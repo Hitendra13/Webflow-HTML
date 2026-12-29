@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "WF Section Copier",
+  "version": "0.2.0",
+  "description": "Pick any section on a live site and paste it into the Webflow Designer as native elements + classes.",
+  "permissions": ["activeTab", "scripting", "storage", "clipboardWrite"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Pick a section to copy to Webflow (Alt+Shift+W)" },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+W" },
+      "description": "Toggle the section picker"
+    }
+  }
+}
